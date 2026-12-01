@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.gatleykitchens.co.uk/sitemap.xml
